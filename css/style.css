@@ -1049,7 +1049,9 @@
 .history-intro h2 { margin: 0 0 20px; font-size: 29px; }
 .history-message { margin: 0; font-size: 23px; font-weight: 600; line-height: 1.65; letter-spacing: -.6px; color: var(--ink); }
 .history-description { margin: 18px 0 0; font-size: 14px; line-height: 1.8; color: var(--muted); }
-.history-photos { display: grid; gap: 16px; width: 100%; max-width: 250px; margin-top: 24px; }
+.history-photos { display: grid; gap: 24px; width: 100%; max-width: 250px; margin-top: 24px; }
+.history-photos figure { display: grid; gap: 12px; margin: 0; }
+.history-photos figcaption { font-size: 14px; font-weight: 700; color: var(--ink); }
 .history-photos img { display: block; width: 100%; height: auto; }
 .history-list { margin: 0; border-top: 2px solid #253d60; }
 .history-row { display: grid; grid-template-columns: 100px 1fr; gap: 24px; padding: 34px 0; border-bottom: 1px dashed #d4dce8; }
