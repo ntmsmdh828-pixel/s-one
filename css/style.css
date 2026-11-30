@@ -1044,12 +1044,12 @@
 }
 /* Company history: introduction and chronological rows */
 .company-history { background: #fff; }
-.history-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.55fr) minmax(0, 250px); gap: 36px; align-items: start; }
+.history-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr); gap: 70px; align-items: start; }
 .history-period { margin: 0 0 22px; color: var(--accent); font-size: 17px; font-weight: 700; }
 .history-intro h2 { margin: 0 0 20px; font-size: 29px; }
 .history-message { margin: 0; font-size: 23px; font-weight: 600; line-height: 1.65; letter-spacing: -.6px; color: var(--ink); }
 .history-description { margin: 18px 0 0; font-size: 14px; line-height: 1.8; color: var(--muted); }
-.history-photos { display: grid; gap: 16px; width: 100%; max-width: 250px; }
+.history-photos { display: grid; gap: 16px; width: 100%; max-width: 250px; margin-top: 24px; }
 .history-photos img { display: block; width: 100%; height: auto; }
 .history-list { margin: 0; border-top: 2px solid #253d60; }
 .history-row { display: grid; grid-template-columns: 100px 1fr; gap: 24px; padding: 34px 0; border-bottom: 1px dashed #d4dce8; }
@@ -1057,8 +1057,8 @@
 .history-row dd { margin: 0; }
 .history-row ul { margin: 3px 0 0; padding-left: 18px; color: #58677c; font-size: 15px; line-height: 1.9; }
 .history-row li + li { margin-top: 8px; }
-@media(max-width: 900px) { .history-grid { gap: 36px; grid-template-columns: 1fr 1.3fr; } .history-photos { grid-column: 2; } .history-row { grid-template-columns: 76px 1fr; gap: 16px; } }
-@media(max-width: 720px) { .history-grid { grid-template-columns: 1fr; gap: 30px; } .history-photos { grid-column: auto; } .history-intro h2 { font-size: 26px; } .history-message { font-size: 21px; } .history-row { padding: 26px 0; } .history-row dt { font-size: 24px; } .history-row ul { font-size: 14px; } }
+@media(max-width: 900px) { .history-grid { gap: 36px; grid-template-columns: 1fr 1.3fr; } .history-row { grid-template-columns: 76px 1fr; gap: 16px; } }
+@media(max-width: 720px) { .history-grid { grid-template-columns: 1fr; gap: 30px; } .history-intro h2 { font-size: 26px; } .history-message { font-size: 21px; } .history-row { padding: 26px 0; } .history-row dt { font-size: 24px; } .history-row ul { font-size: 14px; } }
 /* Company introduction photo */
 .aboutart { display: block; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 58% 52%; border-radius: 16px; box-shadow: 0 14px 36px rgba(23,43,73,.10); }
 @media(max-width:720px) { .aboutart { height: auto; aspect-ratio: 3 / 2; border-radius: 12px; } }
