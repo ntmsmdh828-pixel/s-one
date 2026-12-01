@@ -188,7 +188,7 @@
       });
       const feature = hero.querySelector('.hero-feature');
       const featureTitles = [
-        ['S-ONE C&C', '산업용 플라스틱 배관 전문기업', 'ENGINEERED FLOW SOLUTIONS'],
+        [feature.querySelector('#heroFeatureTitle').textContent, '산업용 플라스틱 배관 전문기업', 'ENGINEERED FLOW SOLUTIONS'],
         ['선박 배관 시스템', '선박·해양 플라스틱 배관 솔루션', 'MARINE PIPING SYSTEM'],
         ['산업·전력설비 배관', '산업설비 냉각수 및 유틸리티 배관', 'INDUSTRIAL PIPING SYSTEM']
       ];
