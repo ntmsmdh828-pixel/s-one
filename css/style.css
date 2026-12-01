@@ -1052,7 +1052,7 @@
 .history-photos { display: grid; gap: 24px; width: 100%; max-width: 250px; margin-top: 24px; }
 .history-photos figure { display: grid; gap: 12px; margin: 0; }
 .history-photos figcaption { font-size: 14px; font-weight: 700; color: var(--ink); }
-.history-photos img { display: block; width: 100%; height: auto; }
+.history-photos img { display: block; width: 100%; height: auto; border-radius: 12px; }
 .history-list { margin: 0; border-top: 2px solid #253d60; }
 .history-row { display: grid; grid-template-columns: 100px 1fr; gap: 24px; padding: 34px 0; border-bottom: 1px dashed #d4dce8; }
 .history-row dt { font-size: 28px; line-height: 1.4; font-weight: 700; letter-spacing: -.7px; color: #1c3154; }
