@@ -46,7 +46,9 @@ window.SONE_SITE_DATA = {
       "category": "piping",
       "text": "내화학성이 요구되는 설비의 배관 소재",
       "detail": "PVDF 배관의 적용 유체·온도·압력 및 공급 범위는 확인이 필요합니다.",
-      "image": "https://images.pexels.com/photos/5953666/pexels-photo-5953666.jpeg?auto=compress&cs=tinysrgb&w=1100"
+      "image": "./image/pvdf-upw-reference.webp",
+      "imageAlt": "초순수 설비에 설치된 PVDF 배관",
+      "imageCaption": "PVDF 초순수 배관 설치 참고 이미지"
     },
     {
       "name": "PVC · C-PVC 배관",
